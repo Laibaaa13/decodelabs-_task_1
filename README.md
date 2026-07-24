@@ -29,6 +29,7 @@ A clean, professional and efficient Python CLI tool to analyze password strength
 - Password policy enforcement demos
 - Beginner-friendly open source contribution
 
+**Usage**
 
 ```bash
 python password_strength.py
